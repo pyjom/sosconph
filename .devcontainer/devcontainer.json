@@ -1,0 +1,50 @@
+{
+  "name": "SOSCON Workshop (Airflow, Docker, K8s, Pandas)",
+
+  // 1. SET THE OPERATING SYSTEM
+  // We are using a pre-built image that includes Python 3.10 and Node.js
+  "image": "mcr.microsoft.com/devcontainers/python:3.10-bullseye",
+
+  // 2. ADD YOUR SOFTWARE (FEATURES)
+  // These add Docker-in-Docker and the Kubernetes (kubectl) tools
+  "features": {
+    // This one lets you use Docker *inside* your Codespace
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    // This one installs 'kubectl' for the Kubernetes workshop
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+      "version": "latest"
+    }
+  },
+
+  // 3. SET THE HARDWARE
+  // This requests the 4-core machine you need
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "8gb" // 4gb is often not enough, 8gb is the next step up
+  },
+
+  // 4. INSTALL PYTHON LIBRARIES AFTER THE CONTAINER IS BUILT
+  // This command runs *after* the Codespace is created
+  "postCreateCommand": "pip install apache-airflow pandas && airflow db init",
+
+  // 5. ADD VS CODE EXTENSIONS
+  // These will be auto-installed in your Codespace
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python", // For Python, Pandas
+        "ms-azuretools.vscode-docker", // For Docker
+        "ms-kubernetes-tools.vscode-kubernetes" // For Kubernetes
+      ]
+    }
+  },
+
+  // 6. FORWARD PORTS
+  // Airflow's webserver runs on port 8080 by default
+  "forwardPorts": [
+    8080
+  ],
+
+  // Sets the user to 'vscode' which has passwordless sudo
+  "remoteUser": "vscode"
+}
