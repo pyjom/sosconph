@@ -1,0 +1,644 @@
+customer_id,gender,age,payment_method
+C223343,Female,31.0,Credit Card
+C581947,Male,46.0,Cash
+C167183,Female,54.0,Credit Card
+C291911,Female,53.0,Credit Card
+C387164,Female,29.0,Debit Card
+C282107,Female,36.0,Credit Card
+C331127,Male,32.0,Cash
+C272419,Female,62.0,Credit Card
+C144823,Female,20.0,Debit Card
+C293612,Female,60.0,Debit Card
+C225949,Female,28.0,Cash
+C268455,Female,64.0,Debit Card
+C176604,Female,39.0,Cash
+C233646,Female,50.0,Cash
+C578468,Female,22.0,Cash
+C211689,Female,44.0,Debit Card
+C113670,Male,28.0,Debit Card
+C140031,Male,32.0,Cash
+C184011,Male,26.0,Credit Card
+C259650,Male,54.0,Cash
+C193427,Female,39.0,Credit Card
+C330263,Female,40.0,Debit Card
+C318751,Male,47.0,Credit Card
+C158981,Female,61.0,Debit Card
+C250159,Female,45.0,Credit Card
+C248629,Female,47.0,Credit Card
+C762577,Female,36.0,Debit Card
+C504052,Female,32.0,Credit Card
+C277496,Female,49.0,Debit Card
+C858710,Female,59.0,Debit Card
+C490638,Female,43.0,Cash
+C173302,Female,28.0,Debit Card
+C678577,Female,20.0,Cash
+C808557,Female,33.0,Credit Card
+C385049,Male,50.0,Debit Card
+C455671,Female,40.0,Debit Card
+C220395,Female,60.0,Credit Card
+C272867,Male,20.0,Debit Card
+C643861,Male,47.0,Cash
+C223168,Female,44.0,Cash
+C165504,Female,18.0,Credit Card
+C228606,Female,59.0,Credit Card
+C258174,Female,64.0,Debit Card
+C277728,Female,53.0,Debit Card
+C166551,Male,21.0,Credit Card
+C132004,Female,31.0,Debit Card
+C915450,Female,31.0,Debit Card
+C101377,Male,27.0,Cash
+C228418,Male,30.0,Credit Card
+C251083,Female,21.0,Cash
+C322584,Male,51.0,Cash
+C196149,Male,30.0,Cash
+C261583,Female,65.0,Cash
+C655155,Female,38.0,Credit Card
+C124565,Female,60.0,Credit Card
+C121491,Female,53.0,Cash
+C819012,Female,69.0,Cash
+C146221,Female,55.0,Credit Card
+C182137,Female,64.0,Credit Card
+C135392,Female,64.0,Cash
+C616017,Female,48.0,Debit Card
+C326875,Female,41.0,Debit Card
+C722796,Female,21.0,Cash
+C844434,Female,31.0,Debit Card
+C157943,Male,27.0,Credit Card
+C339115,Male,66.0,Credit Card
+C240089,Female,61.0,Debit Card
+C546526,Female,33.0,Debit Card
+C275914,Female,45.0,Cash
+C322995,Male,61.0,Cash
+C299663,Male,19.0,Credit Card
+C129500,Female,24.0,Cash
+C242122,Female,24.0,Credit Card
+C127380,Female,38.0,Credit Card
+C179091,Female,63.0,Credit Card
+C288564,Female,35.0,Cash
+C253359,Male,40.0,Cash
+C159252,Male,46.0,Cash
+C317609,Male,67.0,Debit Card
+C217696,Female,63.0,Credit Card
+C277643,Female,49.0,Credit Card
+C523518,Male,34.0,Debit Card
+C236167,Male,56.0,Cash
+C292382,Male,37.0,Credit Card
+C993218,Female,42.0,Cash
+C287147,Male,27.0,Cash
+C156710,Female,36.0,Credit Card
+C157135,Male,22.0,Credit Card
+C111140,Male,27.0,Credit Card
+C306383,Male,65.0,Cash
+C224312,Female,63.0,Credit Card
+C637338,Female,51.0,Cash
+C288685,Female,38.0,Cash
+C123059,Male,54.0,Cash
+C329246,Male,56.0,Cash
+C328716,Female,21.0,Cash
+C666388,Male,52.0,Cash
+C148812,Female,34.0,Cash
+C235131,Female,33.0,Cash
+C252937,Male,18.0,Debit Card
+C258758,Female,64.0,Cash
+C943704,Male,60.0,Cash
+C290322,Female,64.0,Cash
+C157424,Male,39.0,Credit Card
+C122447,Male,24.0,Credit Card
+C524372,Female,69.0,Credit Card
+C313022,Female,34.0,Credit Card
+C333192,Female,44.0,Debit Card
+C178897,Female,32.0,Credit Card
+C134087,Female,51.0,Credit Card
+C302745,Male,62.0,Credit Card
+C116818,Female,46.0,Credit Card
+C194241,Female,21.0,Cash
+C168231,Female,51.0,Credit Card
+C247010,Female,67.0,Cash
+C121602,Female,41.0,Debit Card
+C258626,Female,27.0,Debit Card
+C128936,Female,41.0,Debit Card
+C868281,Female,39.0,Debit Card
+C136119,Male,49.0,Cash
+C666970,Male,63.0,Cash
+C216325,Female,52.0,Credit Card
+C243249,Male,49.0,Cash
+C896310,Female,46.0,Cash
+C869222,Male,39.0,Credit Card
+C562010,Male,34.0,Credit Card
+C316868,Female,34.0,Cash
+C198354,Female,34.0,Credit Card
+C116335,Female,28.0,Credit Card
+C117749,Male,29.0,Cash
+C109398,Female,34.0,Cash
+C305536,Male,48.0,Credit Card
+C473815,Female,52.0,Debit Card
+C308595,Female,56.0,Credit Card
+C336224,Female,50.0,Credit Card
+C311355,Female,40.0,Cash
+C269798,Female,60.0,Credit Card
+C335601,Male,63.0,Cash
+C151854,Female,19.0,Cash
+C221808,Female,22.0,Cash
+C168758,Male,35.0,Cash
+C334154,Male,68.0,Cash
+C206805,Female,52.0,Cash
+C301683,Male,36.0,Credit Card
+C231174,Male,52.0,Cash
+C217298,Female,54.0,Debit Card
+C305995,Female,44.0,Credit Card
+C144800,Male,50.0,Cash
+C471793,Female,37.0,Cash
+C131359,Male,38.0,Debit Card
+C277351,Female,54.0,Debit Card
+C230142,Male,52.0,Cash
+C312514,Female,46.0,Debit Card
+C126764,Female,54.0,Credit Card
+C286022,Female,46.0,Credit Card
+C734463,Female,50.0,Credit Card
+C116517,Female,69.0,Debit Card
+C946880,Female,67.0,Cash
+C167118,Female,42.0,Cash
+C249222,Male,33.0,Credit Card
+C102696,Male,58.0,Debit Card
+C513542,Male,39.0,Cash
+C220259,Female,27.0,Debit Card
+C236746,Female,54.0,Credit Card
+C142248,Female,55.0,Cash
+C939940,Female,54.0,Debit Card
+C869853,Male,40.0,Cash
+C290318,Female,55.0,Cash
+C262037,Female,53.0,Credit Card
+C767070,Female,41.0,Credit Card
+C329380,Female,38.0,Cash
+C287350,Female,31.0,Cash
+C206100,Male,62.0,Cash
+C191517,Female,47.0,Credit Card
+C900955,Female,18.0,Credit Card
+C121724,Male,62.0,Cash
+C326833,Female,44.0,Cash
+C172979,Female,43.0,Cash
+C816805,Female,42.0,Credit Card
+C306704,Female,27.0,Debit Card
+C176364,Male,18.0,Cash
+C120394,Female,41.0,Cash
+C750571,Female,26.0,Cash
+C316721,Female,36.0,Debit Card
+C246128,Male,34.0,Cash
+C182689,Female,55.0,Cash
+C220550,Male,26.0,Cash
+C260980,Female,69.0,Credit Card
+C444555,Male,41.0,Debit Card
+C452094,Female,47.0,Cash
+C618619,Male,57.0,Cash
+C225174,Female,53.0,Credit Card
+C137055,Male,64.0,Cash
+C199469,Female,46.0,Credit Card
+C209287,Male,50.0,Cash
+C221907,Male,69.0,Credit Card
+C130343,Male,29.0,Debit Card
+C937578,Female,24.0,Cash
+C112319,Female,52.0,Cash
+C312183,Male,58.0,Cash
+C198374,Male,55.0,Credit Card
+C292445,Female,37.0,Debit Card
+C219031,Male,69.0,Cash
+C124130,Female,29.0,Cash
+C965257,Male,51.0,Cash
+C213418,Female,27.0,Credit Card
+C775472,Female,67.0,Cash
+C172075,Female,41.0,Cash
+C660613,Female,57.0,Cash
+C291526,Female,42.0,Credit Card
+C190844,Female,69.0,Cash
+C262062,Male,58.0,Credit Card
+C258336,Female,66.0,Debit Card
+C240526,Female,66.0,Cash
+C511238,Female,30.0,Debit Card
+C983564,Female,44.0,Credit Card
+C241270,Female,58.0,Debit Card
+C131812,Female,63.0,Credit Card
+C256262,Male,21.0,Credit Card
+C746549,Male,21.0,Credit Card
+C246791,Female,65.0,Cash
+C141979,Female,26.0,Cash
+C663511,Male,23.0,Cash
+C512848,Female,26.0,Cash
+C938377,Female,46.0,Cash
+C227005,Female,26.0,Cash
+C188378,Male,41.0,Debit Card
+C152756,Female,50.0,Cash
+C252225,Female,20.0,Credit Card
+C303430,Female,19.0,Credit Card
+C499755,Male,26.0,Cash
+C977373,Female,40.0,Cash
+C258798,Male,44.0,Credit Card
+C116907,Female,69.0,Cash
+C851844,Male,40.0,Debit Card
+C671033,Female,22.0,Cash
+C217751,Female,68.0,Credit Card
+C161497,Male,34.0,Credit Card
+C714502,Female,55.0,Cash
+C323821,Male,48.0,Credit Card
+C735882,Female,23.0,Credit Card
+C286926,Female,68.0,Cash
+C645725,Male,63.0,Debit Card
+C310884,Female,56.0,Debit Card
+C164762,Female,56.0,Cash
+C208747,Female,40.0,Credit Card
+C153014,Female,20.0,Credit Card
+C599159,Female,42.0,Cash
+C178445,Female,23.0,Debit Card
+C215363,Female,68.0,Debit Card
+C913722,Male,23.0,Debit Card
+C250248,Female,41.0,Credit Card
+C267462,Female,24.0,Credit Card
+C256769,Female,66.0,Cash
+C591827,Male,43.0,Cash
+C810298,Male,34.0,Cash
+C330572,Female,44.0,Cash
+C126275,Male,20.0,Credit Card
+C104433,Male,30.0,Debit Card
+C909008,Female,30.0,Credit Card
+C326475,Male,34.0,Debit Card
+C828504,Male,45.0,Cash
+C326086,Female,52.0,Debit Card
+C185667,Male,52.0,Debit Card
+C313771,Male,40.0,Cash
+C960472,Female,27.0,Credit Card
+C348835,Male,58.0,Debit Card
+C274860,Female,59.0,Credit Card
+C234151,Male,66.0,Debit Card
+C212029,Male,67.0,Cash
+C306697,Female,26.0,Cash
+C291617,Female,64.0,Cash
+C363993,Female,64.0,Credit Card
+C114634,Female,43.0,Credit Card
+C397242,Male,22.0,Debit Card
+C790045,Female,49.0,Credit Card
+C219867,Female,53.0,Cash
+C105826,Female,25.0,Cash
+C178408,Female,52.0,Debit Card
+C286137,Male,45.0,Cash
+C113761,Male,66.0,Cash
+C314687,Male,51.0,Credit Card
+C336431,Male,64.0,Cash
+C753911,Male,36.0,Credit Card
+C161426,Male,20.0,Cash
+C255585,Female,52.0,Cash
+C243450,Male,20.0,Cash
+C338509,Female,53.0,Credit Card
+C264148,Female,43.0,Cash
+C322003,Female,59.0,Credit Card
+C101697,Male,54.0,Credit Card
+C271471,Female,63.0,Credit Card
+C317566,Male,46.0,Cash
+C735771,Male,67.0,Cash
+C814943,Female,29.0,Debit Card
+C166231,Female,48.0,Cash
+C269028,Male,29.0,Debit Card
+C303283,Male,66.0,Cash
+C251407,Female,65.0,Cash
+C277348,Male,63.0,Credit Card
+C188995,Female,62.0,Debit Card
+C910106,Male,21.0,Credit Card
+C228662,Male,54.0,Cash
+C257362,Female,60.0,Credit Card
+C197406,Female,23.0,Cash
+C212181,Female,62.0,Credit Card
+C394676,Female,32.0,Credit Card
+C209063,Male,36.0,Credit Card
+C151971,Male,48.0,Credit Card
+C205623,Female,23.0,Cash
+C106337,Male,28.0,Cash
+C249466,Male,51.0,Credit Card
+C664184,Female,38.0,Credit Card
+C336700,Male,19.0,Debit Card
+C855724,Female,37.0,Credit Card
+C117916,Female,50.0,Cash
+C187008,Male,42.0,Credit Card
+C931167,Female,29.0,Credit Card
+C158791,Female,23.0,Cash
+C157640,Female,57.0,Cash
+C314850,Female,61.0,Debit Card
+C580549,Female,67.0,Cash
+C129003,Male,53.0,Cash
+C198664,Female,29.0,Debit Card
+C332531,Female,45.0,Cash
+C120337,Female,32.0,Debit Card
+C264417,Male,62.0,Cash
+C112432,Male,46.0,Credit Card
+C304127,Female,64.0,Debit Card
+C114377,Female,59.0,Cash
+C120004,Male,69.0,Credit Card
+C545428,Female,51.0,Cash
+C260844,Female,61.0,Credit Card
+C312634,Female,38.0,Cash
+C603737,Female,45.0,Debit Card
+C256331,Female,40.0,Cash
+C278146,Male,38.0,Debit Card
+C138769,Male,49.0,Credit Card
+C262598,Male,67.0,Debit Card
+C184734,Male,33.0,Cash
+C300172,Female,20.0,Credit Card
+C582261,Female,41.0,Cash
+C115442,Female,27.0,Credit Card
+C332454,Female,47.0,Credit Card
+C846426,Female,56.0,Cash
+C235393,Male,39.0,Cash
+C247420,Female,56.0,Cash
+C179185,Male,43.0,Debit Card
+C224520,Female,65.0,Cash
+C121289,Female,51.0,Debit Card
+C192063,Female,58.0,Cash
+C841935,Female,45.0,Credit Card
+C234480,Male,65.0,Cash
+C629211,Male,50.0,Debit Card
+C582601,Female,33.0,Cash
+C205604,Male,56.0,Cash
+C933377,Female,35.0,Cash
+C172346,Male,61.0,Cash
+C112119,Female,29.0,Cash
+C156745,Male,36.0,Cash
+C781733,Female,64.0,Credit Card
+C113065,Female,54.0,Credit Card
+C154570,Female,55.0,Cash
+C475306,Female,22.0,Debit Card
+C281952,Male,21.0,Credit Card
+C238764,Male,28.0,Cash
+C285727,Female,24.0,Credit Card
+C329689,Male,66.0,Debit Card
+C235351,Female,68.0,Debit Card
+C309187,Female,30.0,Debit Card
+C500939,Male,61.0,Credit Card
+C607438,Female,68.0,Cash
+C263647,Female,37.0,Cash
+C795936,Female,24.0,Credit Card
+C272029,Female,23.0,Cash
+C716882,Female,33.0,Debit Card
+C304540,Female,53.0,Cash
+C664247,Female,42.0,Credit Card
+C225107,Male,41.0,Cash
+C255766,Male,31.0,Credit Card
+C311725,Male,35.0,Cash
+C317512,Male,55.0,Credit Card
+C318910,Male,49.0,Cash
+C171201,Male,64.0,Debit Card
+C432616,Male,55.0,Cash
+C255450,Female,21.0,Credit Card
+C102488,Female,43.0,Credit Card
+C308825,Female,40.0,Credit Card
+C200135,Female,64.0,Debit Card
+C162487,Female,31.0,Credit Card
+C214827,Female,55.0,Cash
+C195043,Male,20.0,Cash
+C611049,Female,25.0,Debit Card
+C312614,Male,30.0,Cash
+C112549,Male,31.0,Debit Card
+C177563,Female,41.0,Cash
+C974664,Male,23.0,Debit Card
+C144905,Female,36.0,Cash
+C463847,Female,39.0,Credit Card
+C717966,Male,61.0,Credit Card
+C175857,Female,58.0,Debit Card
+C898307,Female,57.0,Cash
+C137924,Female,48.0,Cash
+C225873,Male,32.0,Cash
+C120349,Male,52.0,Debit Card
+C272118,Female,50.0,Cash
+C217138,Female,44.0,Cash
+C239698,Female,48.0,Credit Card
+C203037,Female,55.0,Credit Card
+C691402,Female,47.0,Cash
+C829986,Female,23.0,Debit Card
+C230336,Male,61.0,Cash
+C546435,Female,65.0,Cash
+C295343,Female,21.0,Credit Card
+C299891,Female,26.0,Cash
+C303396,Female,40.0,Cash
+C253287,Male,44.0,Debit Card
+C273571,Female,21.0,Cash
+C170192,Female,38.0,Cash
+C290409,Male,66.0,Cash
+C821224,Male,62.0,Cash
+C251418,Female,33.0,Credit Card
+C173981,Female,66.0,Cash
+C185469,Male,33.0,Cash
+C441915,Male,52.0,Debit Card
+C198693,Female,20.0,Cash
+C135991,Female,69.0,Credit Card
+C250379,Male,26.0,Cash
+C276757,Female,39.0,Debit Card
+C337967,Female,25.0,Cash
+C556405,Female,64.0,Cash
+C320839,Female,41.0,Credit Card
+C281399,Male,58.0,Cash
+C817380,Female,56.0,Cash
+C938718,Male,51.0,Credit Card
+C294153,Male,40.0,Cash
+C647073,Female,32.0,Credit Card
+C565574,Female,41.0,Cash
+C626080,Male,43.0,Credit Card
+C338315,Female,28.0,Cash
+C296936,Female,19.0,Credit Card
+C776226,Female,30.0,Cash
+C679677,Female,58.0,Debit Card
+C311992,Female,60.0,Debit Card
+C250690,Female,58.0,Cash
+C565310,Male,62.0,Cash
+C284194,Female,68.0,Cash
+C128219,Female,50.0,Cash
+C265750,Male,21.0,Debit Card
+C268479,Female,35.0,Cash
+C131977,Male,19.0,Credit Card
+C792454,Female,62.0,Debit Card
+C426645,Female,63.0,Cash
+C269708,Female,49.0,Debit Card
+C111176,Male,29.0,Cash
+C119027,Male,65.0,Credit Card
+C498727,Female,63.0,Cash
+C326788,Female,23.0,Credit Card
+C552747,Female,59.0,Cash
+C307772,Male,35.0,Credit Card
+C188962,Female,42.0,Cash
+C288940,Female,60.0,Credit Card
+C129520,Female,39.0,Cash
+C274481,Female,50.0,Cash
+C201956,Male,19.0,Cash
+C170206,Female,33.0,Credit Card
+C693466,Female,31.0,Credit Card
+C299135,Female,18.0,Cash
+C319846,Male,30.0,Cash
+C318318,Female,52.0,Cash
+C226812,Female,41.0,Cash
+C325171,Male,27.0,Debit Card
+C133058,Male,48.0,Credit Card
+C162405,Male,66.0,Credit Card
+C117843,Female,63.0,Debit Card
+C161624,Male,61.0,Debit Card
+C143305,Male,42.0,Cash
+C287852,Female,38.0,Cash
+C179082,Female,27.0,Credit Card
+C275833,Female,54.0,Cash
+C724943,Male,63.0,Cash
+C240893,Female,52.0,Cash
+C324001,Male,42.0,Credit Card
+C334449,Female,26.0,Cash
+C204505,Female,31.0,Cash
+C579180,Male,44.0,Cash
+C220229,Female,24.0,Cash
+C194935,Female,64.0,Debit Card
+C320963,Female,60.0,Credit Card
+C111564,Male,47.0,Debit Card
+C337076,Female,27.0,Credit Card
+C335125,Male,51.0,Credit Card
+C169209,Male,42.0,Credit Card
+C182316,Female,56.0,Cash
+C139834,Male,24.0,Credit Card
+C641084,Male,44.0,Cash
+C264208,Female,41.0,Cash
+C219242,Female,64.0,Credit Card
+C470130,Female,66.0,Cash
+C167025,Male,27.0,Debit Card
+C577531,Female,45.0,Credit Card
+C139185,Female,47.0,Cash
+C308318,Female,37.0,Debit Card
+C110921,Female,38.0,Cash
+C108249,Female,44.0,Cash
+C213644,Female,30.0,Credit Card
+C150792,Male,52.0,Cash
+C192408,Female,23.0,Credit Card
+C914983,Female,36.0,Cash
+C282074,Male,26.0,Cash
+C315492,Male,57.0,Cash
+C537596,Female,47.0,Credit Card
+C443972,Male,28.0,Debit Card
+C326039,Male,59.0,Cash
+C180762,Female,39.0,Debit Card
+C168084,Male,64.0,Credit Card
+C282142,Female,66.0,Credit Card
+C171520,Female,60.0,Cash
+C187711,Male,22.0,Debit Card
+C265551,Male,64.0,Debit Card
+C129705,Female,30.0,Credit Card
+C677617,Male,66.0,Cash
+C330661,Female,46.0,Debit Card
+C306222,Male,22.0,Credit Card
+C566502,Female,47.0,Credit Card
+C315678,Male,32.0,Cash
+C208870,Female,37.0,Cash
+C135429,Male,46.0,Cash
+C145147,Male,49.0,Debit Card
+C224396,Female,27.0,Cash
+C247460,Female,28.0,Debit Card
+C623719,Male,22.0,Credit Card
+C451632,Female,66.0,Cash
+C119013,Female,53.0,Cash
+C313260,Female,37.0,Cash
+C230274,Female,50.0,Debit Card
+C118620,Female,52.0,Cash
+C196680,Male,67.0,Debit Card
+C110189,Female,36.0,Cash
+C316042,Male,26.0,Credit Card
+C529993,Female,57.0,Debit Card
+C152917,Male,57.0,Cash
+C196507,Female,54.0,Debit Card
+C237934,Male,33.0,Credit Card
+C548372,Female,23.0,Cash
+C238830,Male,63.0,Credit Card
+C273904,Female,61.0,Credit Card
+C298701,Female,22.0,Cash
+C183982,Female,67.0,Cash
+C229201,Male,21.0,Cash
+C922334,Male,38.0,Cash
+C117379,Male,45.0,Credit Card
+C179812,Female,18.0,Debit Card
+C108176,Female,59.0,Credit Card
+C300186,Female,28.0,Debit Card
+C271767,Female,27.0,Cash
+C632385,Male,69.0,Cash
+C201324,Male,66.0,Credit Card
+C223212,Male,34.0,Credit Card
+C247841,Male,41.0,Cash
+C128086,Male,66.0,Debit Card
+C239307,Female,26.0,Cash
+C347282,Male,30.0,Cash
+C481875,Male,64.0,Cash
+C203042,Female,55.0,Credit Card
+C161339,Male,55.0,Credit Card
+C336555,Male,24.0,Cash
+C170726,Female,36.0,Cash
+C161988,Female,42.0,Cash
+C255371,Male,22.0,Credit Card
+C235858,Male,37.0,Cash
+C756122,Male,34.0,Credit Card
+C298196,Female,60.0,Debit Card
+C218603,Male,37.0,Credit Card
+C453169,Female,27.0,Cash
+C224731,Male,63.0,Cash
+C212175,Female,48.0,Credit Card
+C128808,Female,23.0,Cash
+C363611,Male,51.0,Credit Card
+C206629,Female,41.0,Debit Card
+C200986,Female,27.0,Debit Card
+C159778,Female,60.0,Cash
+C217989,Female,60.0,Debit Card
+C261537,Male,67.0,Debit Card
+C281280,Male,58.0,Credit Card
+C303645,Female,37.0,Credit Card
+C154650,Female,25.0,Cash
+C142365,Female,23.0,Debit Card
+C132570,Female,43.0,Credit Card
+C210739,Male,58.0,Credit Card
+C286586,Male,25.0,Cash
+C816576,Female,56.0,Cash
+C325037,Female,32.0,Cash
+C135639,Male,52.0,Cash
+C238308,Female,59.0,Credit Card
+C205712,Female,30.0,Credit Card
+C828819,Female,30.0,Cash
+C216688,Female,36.0,Cash
+C965146,Female,48.0,Debit Card
+C132096,Male,36.0,Credit Card
+C310835,Female,54.0,Credit Card
+C732138,Male,41.0,Cash
+C180744,Male,53.0,Debit Card
+C181406,Female,67.0,Credit Card
+C281958,Female,33.0,Debit Card
+C341735,Female,28.0,Credit Card
+C102043,Female,27.0,Credit Card
+C180976,Female,18.0,Cash
+C305779,Female,20.0,Cash
+C313177,Male,28.0,Debit Card
+C758886,Male,48.0,Cash
+C652961,Male,65.0,Cash
+C337281,Male,33.0,Credit Card
+C123995,Male,48.0,Debit Card
+C332698,Female,45.0,Credit Card
+C563729,Female,18.0,Credit Card
+C332322,Female,61.0,Cash
+C142399,Female,53.0,Cash
+C175202,Female,48.0,Debit Card
+C808819,Female,43.0,Cash
+C269657,Female,57.0,Debit Card
+C202010,Male,36.0,Credit Card
+C255660,Female,52.0,Cash
+C204517,Female,68.0,Cash
+C371165,Male,37.0,Credit Card
+C233730,Female,45.0,Cash
+C771442,Male,34.0,Credit Card
+C246028,Female,43.0,Debit Card
+C124879,Male,63.0,Cash
+C302836,Female,56.0,Cash
+C229460,Male,32.0,Credit Card
+C132025,Female,49.0,Cash
+C747440,Female,48.0,Credit Card
+C686961,Female,67.0,Debit Card
+C165518,Male,31.0,Debit Card
+C224160,Female,58.0,Credit Card
+C277159,Female,68.0,Debit Card
+C275910,Female,58.0,Credit Card
+C261885,Female,32.0,Credit Card
+C203641,Female,69.0,Cash
+C132071,Male,44.0,Credit Card
+C148901,Female,51.0,Debit Card
+C107209,Female,32.0,Cash
